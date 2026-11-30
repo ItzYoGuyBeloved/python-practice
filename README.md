@@ -36,3 +36,6 @@ I am learning how Git branches work.
 
 Learning to make changes locally and push them to GitHub.
 
+### GitHub Browser Practice
+
+Learning how GitHub and local Git stay synchronized.

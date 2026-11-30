@@ -38,4 +38,4 @@ Learning to make changes locally and push them to GitHub.
 
 ### GitHub Browser Practice
 
-Learning how GitHub and local Git stay synchronized.
+Learning Git through practical projects and experiments.
